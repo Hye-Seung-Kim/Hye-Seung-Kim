@@ -103,5 +103,5 @@ Software Engineer in Seoul, South Korea (2019–2025), including Java backend to
 ## Connect
 
 - [LinkedIn](https://linkedin.com/in/hyeseungkim)
-- [Portfolio](https://hyeseung-kim.com)
+- [Portfolio](https://seren-kim.com/)
 - [Email](mailto:hyeseung8526@gmail.com)
